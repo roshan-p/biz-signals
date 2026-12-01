@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ACME",
+    "name": "Acme Retail",
+    "loginsLast30d": 420,
+    "openP1": 0,
+    "nps": 9,
+    "renewalInDays": 45,
+    "mauThisMonth": 180,
+    "mauLastMonth": 175
+  },
+  {
+    "id": "BETA",
+    "name": "Beta Logistics",
+    "loginsLast30d": 40,
+    "openP1": 2,
+    "nps": 4,
+    "renewalInDays": 30,
+    "mauThisMonth": 55,
+    "mauLastMonth": 110
+  },
+  {
+    "id": "GAMMA",
+    "name": "Gamma Health",
+    "loginsLast30d": 200,
+    "openP1": 0,
+    "nps": 7,
+    "renewalInDays": 88,
+    "mauThisMonth": 95,
+    "mauLastMonth": 92
+  }
+]

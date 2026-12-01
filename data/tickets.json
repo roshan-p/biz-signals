@@ -1,0 +1,6 @@
+[
+  { "id": "T-1001", "subject": "Payment gateway error", "priority": "P1", "ageHours": 3.5, "status": "open" },
+  { "id": "T-1002", "subject": "Export CSV slow", "priority": "P2", "ageHours": 7.2, "status": "open" },
+  { "id": "T-1003", "subject": "Dark mode request", "priority": "P3", "ageHours": 20, "status": "open" },
+  { "id": "T-1004", "subject": "Login loop on mobile", "priority": "P1", "ageHours": 4.5, "status": "open" }
+]
